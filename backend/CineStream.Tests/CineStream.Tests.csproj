@@ -15,6 +15,12 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\CineStream.Api\CineStream.Api.csproj" />
+    <ProjectReference Include="..\CineStream.Core\CineStream.Core.csproj" />
+    <ProjectReference Include="..\CineStream.Infrastructure\CineStream.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Using Include="Xunit" />
   </ItemGroup>
 

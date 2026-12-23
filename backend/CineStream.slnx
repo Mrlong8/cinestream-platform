@@ -1,1 +1,7 @@
-<Solution />
+<Solution>
+  <Project Path="CineStream.Api/CineStream.Api.csproj" Id="eb797fed-6d6a-46a0-8708-f6ee2adc3a18" />
+  <Project Path="CineStream.Core/CineStream.Core.csproj" Id="71132e10-028b-4a1c-8425-729d39512d69" />
+  <Project Path="CineStream.Infrastructure/CineStream.Infrastructure.csproj" Id="218912b0-e8ad-45b2-9c54-3538b935faef" />
+  <Project Path="CineStream.Tests/CineStream.Tests.csproj" Id="d6fae1fa-0395-4951-95d5-50334ae85c8d" />
+  <Project Path="CineStream.Worker/CineStream.Worker.csproj" Id="54cb3436-fd78-4c2e-8097-f990ee9e69d9" />
+</Solution>
